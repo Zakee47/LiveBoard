@@ -5,7 +5,7 @@
   <sub>A local-first voice and action scaffold built on the tldraw Agent Starter Kit.</sub>
 </p>
 
-![VoiceBoard running with the tldraw canvas and voice sidebar](docs/readme/overview.jpg)
+![VoiceBoard's mock critique next to three shapes it added to the tldraw canvas](docs/readme/overview.jpg)
 
 ## ▍The demo
 
