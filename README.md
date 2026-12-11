@@ -1,8 +1,27 @@
-# VoiceBoard
+<h1 align="center">VoiceBoard</h1>
 
-VoiceBoard is a local-first React + Vite + TypeScript scaffold for a voice-controlled tldraw canvas. It starts from the tldraw Agent Starter Kit and adds stable contracts for the Action Bridge, Realtime Voice, Context, UI, and QA workstreams.
+<p align="center">
+  <b>Talk to the board without leaving the canvas.</b><br>
+  <sub>A local-first voice and action scaffold built on the tldraw Agent Starter Kit.</sub>
+</p>
 
-## VoiceBoard MVP scope
+![VoiceBoard running with the tldraw canvas and voice sidebar](docs/readme/overview.jpg)
+
+## ▍The demo
+
+![The VoiceBoard transcript controls create shapes on the canvas and show a mock critique](docs/readme/demo.gif)
+
+The default branch demonstrates the interaction using its own mock actions. The three shapes are written to the real tldraw editor; no speech model is contacted.
+
+```mermaid
+flowchart LR
+    A["Voice control or transcript demo"] --> B["Session state and transcript"]
+    B --> C["Tool-action bridge"]
+    C --> D["tldraw editor"]
+    D --> E["Canvas context snapshot"]
+```
+
+## ▍MVP scope
 
 - Full-screen tldraw canvas.
 - Right sidebar with voice state, activity, transcript, mock action runner, and the starter-kit chat panel.
@@ -12,7 +31,7 @@ VoiceBoard is a local-first React + Vite + TypeScript scaffold for a voice-contr
 - No auth, persistence, or collaboration.
 - Target browser: Chrome on macOS.
 
-## VoiceBoard setup
+## ▍Run it
 
 ```bash
 npm install
